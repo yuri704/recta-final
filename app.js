@@ -248,6 +248,8 @@ function pregunta(i, retoma = false) {
   V.innerHTML = barra(etq) + `
     ${retoma ? '<p class="sec" style="margin-bottom:14px;font-style:italic">Seguimos por donde lo dejaste.</p>' : ''}
     <h2>${rellena(P.texto)}</h2>
+    ${P.recuerda && !ya ? `<div class="recuerda"><div class="etq">${esc(P.recuerda_titulo || 'Para recordar')}</div>
+      <ul>${P.recuerda.map(r => `<li>${esc(r)}</li>`).join('')}</ul></div>` : ''}
     ${P.abierta && !ya ? '<p class="pista">Si no tienes nada que añadir, pulsa «Saltar».</p>' : ''}
     ${fragmentosHTML(i)}
     <div id="zonaVoz">

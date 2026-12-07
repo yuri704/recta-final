@@ -1,6 +1,6 @@
 {
  "_nota": "Textos de la herramienta. Aprobada por el Owner el 17/11/2026; nombre, plazo y sorteo puestos al día el 07/12/2026 por orden suya. {nombre} se sustituye por el nombre de pila del alumno.",
- "version": "2026-12-07 recta final",
+ "version": "2026-12-07 recta final, preguntas v2",
  "titulo": "La recta final",
  "marca": {
   "izquierda": "Curso de Trading con IA",
@@ -27,29 +27,56 @@
    },
    {
     "titulo": "Habla con naturalidad.",
-    "texto": "No te preocupes por la precisión ni por el orden: te vamos a entender perfectamente. Háblanos de lo que has aprendido y de cómo trabajas ahora. De resultados de trading, mejor no: no es lo que buscamos."
+    "texto": "No te preocupes por la precisión ni por el orden: te vamos a entender perfectamente. Cuéntanos lo que has construido y cómo trabajas ahora, con ejemplos tuyos. De resultados de trading, mejor no: no es lo que buscamos."
    }
   ],
   "nota": "Puedes dejarlo a medias y seguir otro día con el mismo enlace. Estas instrucciones están siempre en el botón «?»."
  },
  "preguntas": [
   {
-   "texto": "Preséntate: a qué te dedicas y qué relación tenías con la inteligencia artificial antes del curso."
+   "texto": "Preséntate: a qué te dedicas, cuánto tiempo llevas con el trading y qué hacías con la inteligencia artificial antes de octubre.",
+   "recuerda_titulo": "Para situarte",
+   "recuerda": [
+    "En octubre, la mayoría la usabais como un chat, de vez en cuando."
+   ]
   },
   {
-   "texto": "¿Qué sabes hacer hoy que en octubre no sabías? Cuéntanos un ejemplo concreto."
+   "texto": "De todo lo que has puesto en marcha en estas semanas, ¿qué te dejó con la boca abierta? Cuéntanos ese momento.",
+   "recuerda_titulo": "Por si te ayuda a recordar",
+   "recuerda": [
+    "El día que plantaste la semilla y apareció tu equipo de seis agentes, con su memoria.",
+    "Tu factoría de datos trabajando sola hasta poner el lote en verde.",
+    "El simulador, vela a vela, sin dejarte ver el futuro.",
+    "Explicar una regla con tus palabras y tener el backtest en segundos.",
+    "Los cuatrocientos monos de la batería «¿ventaja o azar?».",
+    "La mesa que te repone el stop si lo quitas."
+   ]
   },
   {
-   "texto": "¿Qué es lo que más te ha sorprendido?"
+   "texto": "¿Qué tienes hoy funcionando en tu ordenador que en septiembre te habría parecido ciencia ficción? Cuéntanos qué le pides a tu equipo en un día normal.",
+   "recuerda_titulo": "Lo que ya es tuyo",
+   "recuerda": [
+    "Tu equipo de agentes y los nombres que les pusiste.",
+    "Tu informe de mercado, hecho con tus fuentes.",
+    "La factoría, el simulador y el motor, la batería de pruebas.",
+    "El puente y el panel, la mesa y el auditor de tu diario."
+   ]
   },
   {
-   "texto": "¿Qué cambiarías o mejorarías del curso?"
+   "texto": "¿Qué te daba respeto antes de empezar y cómo ha sido en realidad?",
+   "recuerda_titulo": "Lo que más se oye antes de entrar",
+   "recuerda": [
+    "«No sé programar.»",
+    "«No voy a tener tiempo para seguir las clases.»",
+    "«Me voy a quedar descolgado.»",
+    "«Esto será para ingenieros.»"
+   ]
   },
   {
-   "texto": "¿Qué le dirías a alguien como tú que está dudando si entrar en la siguiente promoción?"
+   "texto": "Piensa en alguien como tú en septiembre, dudando si entrar en la segunda promoción. ¿Qué le dirías?"
   },
   {
-   "texto": "Si quieres contarnos algo más, este es el sitio.",
+   "texto": "Y ahora, solo para nosotros: ¿qué cambiarías o mejorarías del curso? Esto no se lo enseñamos a nadie. Si quieres contarnos algo más, también es el sitio.",
    "abierta": true
   }
  ],
