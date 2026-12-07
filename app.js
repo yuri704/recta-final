@@ -1,4 +1,4 @@
-// El ecuador del curso: experiencia de los alumnos por voz.
+// La recta final: experiencia de los alumnos por voz.
 // Clon de la herramienta del RACE (24/10/2026) con la estética del curso. Los textos viven en
 // contenido.json; el estado de cada alumno, en la API (servidor.py en local, Supabase al
 // desplegar). El código del enlace (?c=) es la identificación.
