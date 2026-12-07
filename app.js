@@ -115,6 +115,8 @@ function pruebaMic(despues, mensaje) {
     <h2>Primero, probemos el micrófono</h2>
     <p style="margin-top:14px">Pulsa el micrófono, di tu nombre y desde dónde contestas, y vuelve
       a pulsarlo. Después escúchate.</p>
+    <p class="nota" style="margin-top:16px">Al pulsarlo, es posible que el navegador te pregunte
+      si permites usar el micrófono. Dile que sí («Permitir»): sin ese permiso no podemos oírte.</p>
     <div class="grabador">
       <button class="mic" id="pmic" aria-label="Probar el micrófono">${SVG_MIC}</button>
       <div class="ondas" id="ondas">${'<i></i>'.repeat(24)}</div>
